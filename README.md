@@ -40,9 +40,6 @@
 * REST API
 * Mongoose (MongoDB)
 
-### Storage & Service
-* Cloudinary (จัดเก็บรูปภาพ)
-* Nodemailer / Email Service (ส่ง OTP)
 
 ## Main Features
 * 📚 เพิ่ม / แก้ไข / ลบหนังสือ
