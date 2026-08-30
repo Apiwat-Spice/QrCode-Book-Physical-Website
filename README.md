@@ -1,83 +1,55 @@
-npm install express mongoose dotenv cors multer cloudinary multer-storage-cloudinary
-npm install nodemon --save-dev
-npm install bcryptjs
-npm install express-session
-npm install connect-mongo@4
-npm install nodemailer otp-generator dotenv
+# งานส่วนนี้เป็นงานวิชา 01418332 Project Management and Digital Startup
 
+## About
+ระบบจัดการห้องสมุดออนไลน์ (E-Book / Library Management) ที่รองรับทั้งผู้ใช้งานทั่วไปและผู้ดูแลระบบ  
+ผู้ใช้สามารถลงทะเบียน เข้าสู่ระบบ ค้นหาและดูหนังสือได้ ส่วนผู้ดูแลระบบสามารถจัดการหนังสือ ผู้ใช้งาน สร้างโค้ดหนังสือ และอัปโหลดไฟล์ผ่าน Cloudinary
 
-npm install qrcode
-npm install bwip-js
-npm i jsbarcode canvas
+## My Responsibilities
 
-npm install chart.js
+### Frontend Development
+* พัฒนาหน้าเว็บทั้งหมดด้วย HTML, CSS และ JavaScript
+* ออกแบบและพัฒนาหน้าจอสำหรับผู้ใช้งานทั่วไป (หน้าแรก, ห้องสมุด, เข้าสู่ระบบ, ลงทะเบียน)
+* พัฒนาหน้าจอสำหรับผู้ดูแลระบบ (เพิ่มหนังสือ, สร้างโค้ดหนังสือ, เพิ่ม Admin)
+* พัฒนาระบบ Theme สลับได้หลายแบบ (Retro, Swiss, Y2K)
+* เชื่อมต่อ Frontend กับ Backend ผ่าน REST API
+* แสดงข้อมูลหนังสือและผู้ใช้งานจาก Backend แบบ Dynamic
 
-npm install winston winston-mongodb
+### Backend Development
+* พัฒนา Backend ด้วย Node.js และ Express.js
+* พัฒนา REST API สำหรับระบบ Authentication (Register, Login, OTP)
+* พัฒนา REST API สำหรับจัดการข้อมูลหนังสือ (CRUD)
+* พัฒนา API สำหรับระบบ Admin และการสร้าง Book Code
+* เชื่อมต่อ Backend กับ MongoDB ผ่าน Mongoose
+* พัฒนา Middleware สำหรับตรวจสอบสิทธิ์ (Auth) และการอัปโหลดไฟล์
 
-npm install crypto
+### File & Email Management
+* เชื่อมต่อ Cloudinary สำหรับจัดเก็บรูปภาพปกหนังสือ
+* จัดการ URL ของรูปภาพผ่าน Cloudinary
+* พัฒนาระบบส่ง OTP ผ่านอีเมล (sendEmail.js)
 
-have 5 id all pss:1234
-test0@gmail.com
-test1@gmail.com
-test2@gmail.com
-test3@gmail.com
-test4@gmail.com
-test5@gmail.com
+## Technologies
 
-Register index 146
+### Frontend
+* HTML
+* CSS (รองรับหลายธีม: Retro, Swiss, Y2K)
+* JavaScript (Vanilla JS)
 
-```
-star-up
-├─ README.md
-├─ components
-│  ├─ footer.html
-│  └─ navbar.html
-├─ config
-│  ├─ cloudinary.js
-│  └─ db.js
-├─ controllers
-│  ├─ adminController.js
-│  ├─ authController.js
-│  └─ bookController.js
-├─ middleware
-│  ├─ auth.js
-│  └─ upload.js
-├─ models
-│  ├─ Book.js
-│  ├─ BookCode.js
-│  ├─ OTP.js
-│  └─ User.js
-├─ package-lock.json
-├─ package.json
-├─ public
-│  ├─ addAdmin.html
-│  ├─ addbook.html
-│  ├─ createCode.html
-│  ├─ css
-│  │  ├─ retro.css
-│  │  ├─ style.css
-│  │  ├─ swiss.css
-│  │  └─ y2k.css
-│  ├─ images
-│  │  └─ default-cover.png
-│  ├─ index.html
-│  ├─ js
-│  │  ├─ createCode.js
-│  │  ├─ dashboard.js
-│  │  ├─ index.js
-│  │  ├─ layout.js
-│  │  ├─ library.js
-│  │  ├─ main.js
-│  │  └─ settings.js
-│  ├─ library.html
-│  ├─ login.html
-│  └─ register.html
-├─ routes
-│  ├─ adminRoutes.js
-│  ├─ authRoutes.js
-│  └─ bookRoutes.js
-├─ server.js
-└─ utils
-   └─ sendEmail.js
+### Backend
+* Node.js
+* Express.js
+* REST API
+* Mongoose (MongoDB)
 
-```
+### Storage & Service
+* Cloudinary (จัดเก็บรูปภาพ)
+* Nodemailer / Email Service (ส่ง OTP)
+
+## Main Features
+* 📚 เพิ่ม / แก้ไข / ลบหนังสือ
+* 🖼️ อัปโหลดและจัดการรูปภาพปกหนังสือผ่าน Cloudinary
+* 🔑 ระบบ Authentication (Register / Login + OTP)
+* 👤 จัดการข้อมูลผู้ใช้งาน
+* 🎫 สร้างและจัดการ Book Code
+* 🛠️ ระบบ Admin Panel
+* 🎨 สลับธีมได้หลายแบบ
+* 🔄 เชื่อมต่อข้อมูลระหว่าง Frontend และ Backend แบบ Real-time ผ่าน REST API
